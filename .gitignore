@@ -9,7 +9,7 @@ node_modules/
 *.jpeg
 *.png
 
-# Model files (these are usually very big)
+# Model files (very large)
 *.pt
 *.keras
 *.tflite
